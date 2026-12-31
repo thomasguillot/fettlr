@@ -9,6 +9,23 @@ export const LICENSE_URL = `${REPO_URL}/blob/main/LICENSE`;
 export const AUTHOR_NAME = "Thomas Guillot";
 export const AUTHOR_URL = "https://thomasguillot.com/";
 export const year = String(new Date().getFullYear());
+export const INSTALL_STEPS = [
+  {
+    title: "Drag it into Applications",
+    description:
+      "Open the .dmg you downloaded, then drag Fettlr onto the Applications shortcut inside it.",
+  },
+  {
+    title: "Open it, then allow it",
+    description:
+      'Double-click Fettlr in your Applications folder. When macOS says it "can\'t verify the developer," click Done, not Move to Trash. Then open System Settings, Privacy & Security, scroll to Security, and click Open Anyway.',
+  },
+  {
+    title: "Confirm",
+    description:
+      "Authenticate and click Open. macOS only asks once; after that Fettlr launches normally.",
+  },
+];
 
 function readVersion(): string | undefined {
   try {

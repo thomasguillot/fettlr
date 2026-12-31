@@ -160,7 +160,13 @@ p {
   }
 
   .n-close {
+    border: 1px solid var(--color-border);
     border-radius: var(--radius-xl);
+    background-color: var(--color-bg-subtle);
+    padding: clamp(1.75rem, 4vw, 3.5rem);
+  }
+
+  :root:not(.dark) .n-close {
     --color-text: var(--color-inverse-contrast);
     --color-text-muted: var(--color-inverse-muted);
     --color-border: var(--color-inverse-border);
@@ -169,9 +175,9 @@ p {
     --color-accent-contrast: var(--color-inverse);
     --color-accent-text: var(--color-inverse-contrast);
     --color-ring: var(--color-inverse-contrast);
+    border-color: var(--color-inverse);
     background-color: var(--color-inverse);
     color: var(--color-text);
-    padding: clamp(1.75rem, 4vw, 3.5rem);
   }
 
   .n-spec {
